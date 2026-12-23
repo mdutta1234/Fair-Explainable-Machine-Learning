@@ -1,0 +1,7 @@
+model,rank,feature,importance
+Model-Accurate,1,housing,29.8566
+Model-Accurate,2,loan,21.1131
+Model-Accurate,3,education,15.1932
+Model-Fair,1,housing,28.7772
+Model-Fair,2,loan,21.3307
+Model-Fair,3,education,14.9543

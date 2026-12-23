@@ -1,0 +1,3 @@
+model,accuracy,p_percent
+Model-Accurate,89.4,90.41
+Model-Fair,89.2,98.16
